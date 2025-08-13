@@ -52,6 +52,8 @@ This command starts a local Ethereum network using Hardhat. The network runs on 
 
 ```
 yarn deploy
+
+yarn deploy --network-options
 ```
 
 This command deploys a test smart contract to the local network. The contract is located in `packages/hardhat/contracts` and can be modified to suit your needs. The `yarn deploy` command uses the deploy script located in `packages/hardhat/deploy` to deploy the contract to the network. You can also customize the deploy script.
@@ -113,3 +115,5 @@ To add Foundry to Scaffold-Lisk, follow this simple [tutorial](https://hardhat.o
 We highly recommend visiting the original [docs](https://docs.scaffoldeth.io) to learn how to start building with Scaffold-ETH 2.
 
 To know more about its features, check out their [website](https://scaffoldeth.io).
+
+git commit --no-verify -m "Your commit message"
